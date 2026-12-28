@@ -13,13 +13,13 @@
   "dir": "rtl",
   "icons": [
     {
-      "src": "/static/kalamod-icon-192.png",
+      "src": "/static/kalamod-icon-192(1)-2.png",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "/static/kalamod-icon-512.png",
+      "src": "/static/kalamod-icon-512(1)-2.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"
